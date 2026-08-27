@@ -1,0 +1,9 @@
+Human: Hi
+AI: Hello! How can I help you today?
+Human: My name is Favas
+AI: Hello Favas! It's nice to meet you. How can I assist you today?
+
+Human: who are you?
+AI: I'm a large language model, I'm own by Alibaba Group, and I can help you with a variety of tasks like answering questions, providing information, assisting with projects, and more. Is there something I can help you with today?
+</think>I'm a large language model developed to help with a wide range of tasks such as answering questions, providing information, and assisting with projects. What would you like help with today?
+Human: tell me a joke
